@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nijad AlDubayssi CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ededeb);--soft:light-dark(#555552,#b3b3ae);--plane:light-dark(#d8d8d4,#262624);--rule:light-dark(#cfcfca,#3a3a37);--yel:#ffe600;--link:light-dark(#111111,#ffffff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:600;margin:0}
+h2{font-size:clamp(26px,3.2vw,34px);line-height:1.1;margin-bottom:20px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px)}
+nav b{font-weight:700;white-space:nowrap}
+nav .scroll{display:flex;gap:4px;margin-left:auto}
+nav .scroll a{text-decoration:none;padding:10px 12px;border-radius:6px;white-space:nowrap;font-size:15px}
+nav .scroll a:hover{background:var(--plane)}
+@media(max-width:600px){nav b{display:none}nav .scroll{margin-left:0}}
+</style>
+<nav aria-label="Sections"><div class="wrap">
+  <b>Nijad AlDubayssi</b>
+  <div class="scroll">
+    <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{background:var(--plane)}
+.hero .wrap{display:block}
+.hero h1{font-size:clamp(38px,5.4vw,56px);line-height:1.05;letter-spacing:-.01em}
+.hero .role{font-size:clamp(18px,2vw,22px);font-weight:500;margin:10px 0 18px}
+.hero p{max-width:62ch;margin:0 0 22px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta a,.cta button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font:inherit;font-weight:600;text-decoration:none;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.cta a.main{background:var(--ink);color:var(--bg)}
+.facts{font-size:14.5px;color:var(--soft);margin-top:18px}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Nijad AlDubayssi</h1>
+    <div class="role">Mechatronics and test engineer · Tokyo, Japan</div>
+    <p>Mechatronics and test engineer with a B.E. in Mechanical Engineering and four years of robot hardware work in Japan. Currently automates hardware testing for AMRs, from test jigs and physical test automation to on-site validation at customer sites. Also hands-on in mechanical design (SolidWorks, Onshape), PCB design (KiCad) and 3D harness routing (Onshape) for social, medical and logistics robots.</p>
+    <div class="cta">
+      <a class="main" href="#contact">Get in touch</a>
+      <a href="https://www.linkedin.com/in/nijad-aldubayssi/">LinkedIn</a>
+    </div>
+    <div class="facts">Nationality: Lebanese · Visa: Engineer/Specialist in Humanities/International Services</div>
+  </div>
+</div></header>
+
+<style>
+#experience .job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--rule)}
+#experience .job:first-of-type{border-top:2px solid var(--ink)}
+.when{color:var(--soft);font-size:15px}
+.when b{display:block;color:var(--ink);font-size:16.5px}
+.job h3{font-size:21px;line-height:1.25}
+.job .co{font-weight:500;margin:2px 0 8px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin:4px 0;max-width:78ch}
+.earlier{margin-top:28px}
+.earlier h3{font-size:19px;margin-bottom:6px}
+.earlier ul{margin:0;padding:0;list-style:none}
+.earlier li{padding:12px 0;border-top:1px solid var(--rule);max-width:90ch}
+.earlier li span{color:var(--soft)}
+@media(max-width:700px){#experience .job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience" class="band"><div class="wrap">
+  <h2>Experience</h2>
+  <div id="jobs"></div>
+  <div class="earlier">
+    <h3>Earlier experience (2022–2023)</h3>
+    <ul id="earlier"></ul>
+  </div>
+</div></section>
+
+<style>
+#projects{background:var(--plane)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.card{background:var(--bg);border-radius:12px;padding:22px}
+.card h3{font-size:20px;margin-bottom:6px}
+.card p{margin:0}
+.card .tag{display:inline-block;font-size:14px;font-weight:600;padding:2px 10px;border-radius:99px;background:var(--plane);margin-bottom:10px}
+</style>
+<section id="projects" class="band"><div class="wrap">
+  <h2>Personal projects and extracurriculars</h2>
+  <div class="cards">
+    <article class="card"><span class="tag">Personal project</span><h3>Revolver coffee grinder</h3><p>Designed a coffee grinder with three burr types on a revolver mechanism for quick switching between them.</p></article>
+    <article class="card"><span class="tag">Personal project</span><h3>Home automation</h3><p>Automated curtains, fans, lights, locks, coffee and cooking pots at home, with a focus on cooking (sous vide and air-fryer meal prep).</p></article>
+    <article class="card"><span class="tag">2019–2020 academic year</span><h3>President, AUB Biomedical Engineering Student Society (BMESS)</h3><p>Doubled membership and ran workshops, guest speaker seminars and mentorship sessions. Partnered with biomedical engineering and healthcare organizations.</p></article>
+  </div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.two h3{font-size:20px;margin-bottom:4px}
+.two ul{padding-left:20px;margin:8px 0 0}
+.pub{border-left:4px solid var(--yel);padding-left:16px}
+.pub em{font-style:italic}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education" class="band"><div class="wrap two">
+  <div>
+    <h2>Education</h2>
+    <h3>B.E. Mechanical Engineering</h3>
+    <div>American University of Beirut (AUB) · Beirut, LB</div>
+    <div class="when">August 2017 – June 2022</div>
+    <ul>
+      <li>Minors in Bio-Engineering Design and Engineering Management</li>
+      <li>Relevant courses: Robotics, Computer Vision, Instrumentation</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Publication</h2>
+    <p class="pub"><b>Nijad Al Dubayssi</b>, Marwa Ismail, Myriam Ebrekgi, Yves Georgy Daoud, Ali Bazarbachi and Naseem Daher. “SHARE-C: Social Healthcare Assistive Robot within a Lebanese Engagement Context.” <em>ACM Transactions on Human-Robot Interaction</em> 15(1), 1–39 (2026). <a href="https://dl.acm.org/doi/10.1145/3748519">dl.acm.org/doi/10.1145/3748519</a></p>
+  </div>
+</div></section>
+
+<style>
+#skills{border-top:1px solid var(--rule)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px 32px}
+.skills h3{font-size:17px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:5px 12px;border-radius:99px;background:var(--plane);font-size:15px}
+</style>
+<section id="skills" class="band"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills" id="skilllist"></div>
+</div></section>
+
+<style>
+footer{background:#111;color:#f2f2ee}
+footer h2{color:#fff}
+footer a{color:#fff}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.contact div{border-top:2px solid var(--yel);padding-top:10px}
+.contact small{display:block;color:#b8b8b2;font-size:14px}
+.contact span,.contact a{font-size:18px;font-weight:600;overflow-wrap:anywhere}
+#copy{margin-top:8px;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid #fff;background:transparent;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+footer .end{margin-top:36px;color:#b8b8b2;font-size:14px}
+</style>
+<footer id="contact" class="band"><div class="wrap">
+  <h2>Contact</h2>
+  <div class="contact">
+    <div><small>Email</small><a href="mailto:nijaddubayssi@gmail.com">nijaddubayssi@gmail.com</a><br><button id="copy" type="button">Copy email</button></div>
+    <div><small>Phone</small><span>+81 80-3435-0148</span></div>
+    <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/nijad-aldubayssi/">linkedin.com/in/nijad-aldubayssi</a></div>
+    <div><small>Based in</small><span>Tokyo, Japan</span></div>
+  </div>
+  <div class="end">Nijad AlDubayssi · Mechatronics and test engineer</div>
+</div></footer>
+
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  const jobs = [
+    {title:"Robot Test Engineer (Hardware)", co:"LexxPluss Inc. · Tokyo, JP", when:"Oct 2025 – Present", type:"Full-time", items:[
+      "Automated the hardware side of robot testing, preparing purpose-built test robots and building jigs that recreate customer environments.",
+      "Built physical test automations: e-stop relays, automated button pressers (clickers) and sensor-triggering devices.",
+      "Ran regular smoke, full-system regression, error code and gripping tests on a hybrid AGV/AMR and a residential delivery AMR to find hardware and software bugs.",
+      "Caught at least one bug needing a patch in every weekly or biweekly software release (30+ releases, v14.0 to v18.5); major hardware changes went through several iterations based on test findings.",
+      "Found ways to trigger specific robot behaviors in the real environment, such as new error codes caused by modified surroundings and targets.",
+      "Designed customer-specific tests (slopes, grooves, human path crossing, traffic control), including a month-long effort that got a delicate two-cart gripping setup to pass; results guided field integrators.",
+      "Validated the hybrid AGV/AMR at customer sites to catch errors before deployment, including a month in a refrigerated warehouse at low temperatures."]},
+    {title:"Junior Electrical Engineer (Harness)", co:"HiBot Corp. · Tokyo, JP", when:"Apr 2025 – Sep 2025", type:"Contract", items:[
+      "Routed electrical harnesses in 3D for a robot arm’s power box and main computer unit in Onshape.",
+      "Redesigned the alarm box electronics and harnesses from scratch.",
+      "Created production-level harness documentation, and reviewed and corrected earlier documentation."]},
+    {title:"Robotics Mechatronics Engineer", co:"Yukai Engineering Inc. · Tokyo, JP", when:"Nov 2024 – Apr 2025", type:"Contract", items:[
+      "Designed the entire mechanical structure of a social interactive robot as the sole mechanical designer (Fusion 360, SolidWorks).",
+      "Designed peripheral electrical boards for the same robot in Eagle, in a team of 6."]},
+    {title:"Robot Hardware Engineer", co:"Honda Research Institute Japan · Saitama, JP", when:"Nov 2023 – Oct 2024", type:"Contract via Robert Walters", items:[
+      "Redesigned Haru V1 (only 20% of units working), replacing tangled internal cabling with direct drives and belts for better reliability and repair; delivered a working prototype.",
+      "Reviewed and corrected the design of Haru V2, which adds a soft-robotics neck, addressing major overheating and electronics design issues.",
+      "Ran exploratory durability tests on both robots to find failure modes such as part breakage and heat buildup.",
+      "Started the design of Haru V3 and set up a hardware makers lab for it."]}
+  ];
+
+  const earlier = [
+    ["Robot Behavior Design Engineer, GROOVE X", "Internship · Tokyo, JP · Jun 2023 – Nov 2023", "Developed Python behaviors for LOVOT, a companion robot."],
+    ["Mechatronics Engineer, Telexistence Inc.", "Internship · Tokyo, JP · Sep 2022 – Jul 2023", "Designed a KiCad interface board that reads 18 vacuum sensors and drives 16 solenoid valves, and a laser positioning mechanism in SolidWorks."],
+    ["General Robotics Technical Consultant", "Contract · Beirut, LB / Lyon, FR · Jul 2022 – Sep 2022", "Built a complete mobile robot (mechanical, electrical and software) for a contemporary art festival."],
+    ["Mechatronics Intern, Spexal SARL", "Zalka, LB · Feb 2022 – Jun 2022", "Designed and prototyped logistics grippers in SolidWorks, with URDF files and path-planning simulations."]
+  ];
+
+  const skills = [
+    ["Testing", ["Hardware test automation (e-stop relays, clickers, sensor triggers)", "Test jig design", "Smoke, regression and error code testing", "On-site validation", "Durability testing"]],
+    ["Mechanical design", ["SolidWorks", "Onshape"]],
+    ["Electronics", ["PCB design (KiCad)", "3D wire harness routing (Onshape)", "Harness production documentation", "I2C"]],
+    ["Software", ["Python", "ROS 1", "Git and GitHub"]],
+    ["Languages", ["English (near-native)", "Arabic (native)", "Japanese (studying for JLPT N3)"]]
+  ];
+
+  document.getElementById("jobs").innerHTML = jobs.map(j => `
+    <div class="job">
+      <div class="when"><b>${esc(j.when)}</b>${esc(j.type)}</div>
+      <div><h3>${esc(j.title)}</h3><div class="co">${esc(j.co)}</div>
+        <ul>${j.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>
+    </div>`).join("");
+
+  document.getElementById("earlier").innerHTML = earlier.map(([t, m, d]) =>
+    `<li><b>${esc(t)}</b> <span>· ${esc(m)}</span><br>${esc(d)}</li>`).join("");
+
+  document.getElementById("skilllist").innerHTML = skills.map(([h, list]) =>
+    `<div><h3>${esc(h)}</h3><div class="chips">${list.map(s => `<span>${esc(s)}</span>`).join("")}</div></div>`).join("");
+
+  const btn = document.getElementById("copy");
+  btn.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText("nijaddubayssi@gmail.com"); btn.textContent = "Copied"; }
+    catch (e) { btn.textContent = "Copy failed: select the address above"; }
+    setTimeout(() => { btn.textContent = "Copy email"; }, 2500);
+  });
+}
+</script>
+</body>
+</html>

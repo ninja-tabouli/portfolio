@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nijad AlDubayssi project portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ededeb);--soft:light-dark(#555552,#b3b3ae);--plane:light-dark(#d8d8d4,#262624);--rule:light-dark(#cfcfca,#3a3a37);--yel:#ffe600;--link:light-dark(#111111,#ffffff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:600;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.08;margin-bottom:8px}
+.lede{color:var(--soft);margin:0 0 28px;max-width:66ch}
+.scroll{overflow-x:auto}
+img{display:block;width:100%;height:auto}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.plate{background:#fff;border-radius:10px;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{padding:3px 11px;border-radius:99px;background:var(--plane);font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px)}
+nav b{font-weight:700;white-space:nowrap}
+nav .scroll{display:flex;gap:4px;margin-left:auto}
+nav .scroll a{flex:none;text-decoration:none;padding:10px 12px;border-radius:6px;white-space:nowrap;font-size:15px}
+nav .scroll a:hover{background:var(--plane)}
+@media(max-width:600px){nav b{display:none}nav .scroll{margin-left:0}}
+</style>
+<nav aria-label="Sections"><div class="wrap">
+  <b>Nijad AlDubayssi</b>
+  <div class="scroll">
+    <a href="#work">Work</a><a href="#university">University</a><a href="#personal">Personal</a><a href="#contact">Contact</a><a href="cv.html">Full CV</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{background:var(--plane)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,58px);line-height:1.05;letter-spacing:-.01em}
+.hero .role{font-size:clamp(18px,2vw,22px);font-weight:500;margin:10px 0 16px}
+.hero p{max-width:56ch;margin:0 0 22px}
+.jump{display:flex;flex-wrap:wrap;gap:10px}
+.jump a{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.jump a.main{background:var(--ink);color:var(--bg)}
+.jump a.pdf{background:var(--yel);color:#111;border-color:#111}
+.hero figure img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero figcaption{color:var(--ink)}
+.hero figcaption b{background:var(--yel);color:#111;padding:1px 6px;border-radius:4px;margin-right:6px;font-weight:600}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Project portfolio</h1>
+    <div class="role">Nijad AlDubayssi · Mechatronics and test engineer · Tokyo</div>
+    <p>Robots and machines I have designed and built: on the job, at the American University of Beirut, and on my own.</p>
+    <div class="jump">
+      <a class="main" href="#work">Robots from work</a>
+      <a href="#university">University projects</a>
+      <a href="#personal">Personal projects</a>
+      <a class="pdf" href="https://drive.google.com/file/d/1T4gJvsQgRAGU5B0RSNJnm6IsFJotXGxi/view?usp=sharing">Download PDF</a>
+    </div>
+  </div>
+  <figure>
+    <img src="img/biennale-visitors.jpg" width="1024" height="768" alt="Visitors standing in a marked circle beside a low black robot carrying a large screen, in an exhibition hall">
+    <figcaption><b>Work</b>Autonomous art robot at the Lyon Biennale of Contemporary Art</figcaption>
+  </figure>
+</div></header>
+
+<style>
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3.5vw,48px);padding:26px 0 34px;border-top:2px solid var(--ink)}
+.feature h3{font-size:clamp(24px,2.6vw,30px);line-height:1.15}
+.feature .meta{font-weight:500;color:var(--soft);margin:6px 0 12px}
+.feature p{margin:0 0 14px;max-width:68ch}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.figs div{border-top:4px solid var(--yel);padding-top:6px}
+.figs b{display:block;font-size:clamp(26px,3vw,36px);line-height:1.1;font-weight:700}
+.figs span{font-size:14.5px;color:var(--soft)}
+.points{list-style:none;padding:0;margin:0}
+.points li{padding:10px 0;border-top:1px solid var(--rule)}
+.points b{display:block}
+.pics{display:grid;gap:12px;align-content:start}
+.pics.two{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center}
+.pics.two figcaption{grid-column:1/-1;margin-top:0}
+@media(max-width:860px){.feature{grid-template-columns:minmax(0,1fr)}.feature .pics{order:-1}}
+@media(max-width:480px){.figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+<style>
+.job{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:8px 36px;padding:26px 0;border-top:1px solid var(--rule)}
+.job:first-of-type{border-top:2px solid var(--ink)}
+.when b{display:block;font-size:15px;font-weight:600;color:var(--soft)}
+.when .co{display:block;font-size:19px;font-weight:600;line-height:1.3;margin-top:2px}
+.when span:last-child{display:block;font-size:14.5px;color:var(--soft);margin-top:2px}
+.projs{display:grid;gap:28px}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:16px 32px;align-items:start}
+.proj+.proj{padding-top:28px;border-top:1px dashed var(--rule)}
+.proj h3{font-size:clamp(20px,2vw,24px);line-height:1.2;margin-bottom:6px}
+.proj p{margin:0 0 12px;max-width:62ch}
+.media{display:grid;gap:8px}
+.media.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.media figcaption{grid-column:1/-1;margin-top:0}
+.tile{position:relative;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:light-dark(#ecece8,#2a2a28)}
+.tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.tile.empty{display:grid;place-items:center;border:2px dashed var(--rule);background:transparent}
+.tile.empty span{color:var(--soft);font-size:14px}
+@media(min-width:1000px){.proj .media{position:sticky;top:84px}}
+@media(max-width:900px){.job{grid-template-columns:minmax(0,1fr)}.proj{grid-template-columns:minmax(0,1fr)}.proj .media{order:-1}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <h2 style="margin-bottom:24px">Robots from work</h2>
+  <div class="job">
+    <div class="when"><b>Oct 2025 – Present</b><span class="co">LexxPluss Inc.</span><span>Robot Test Engineer (Hardware)</span></div>
+    <div class="projs">
+      <article class="proj">
+        <div class="ptxt"><h3>Lexx500 robot and LexxTug cart gripper</h3><p>Hardware test automation, regular release and gripping tests, customer-specific tests, and on-site validation before deployment.</p></div>
+        <figure class="media"><div class="tile"><img src="img/lexxpluss-aeon.jpg" width="720" height="405" loading="lazy" alt="AEON NEXT and LexxPluss logos beside a Lexx500 robot gripping a roll cage cart stacked with boxes in a warehouse"></div><div class="tile"><img src="img/lexxpluss-2.jpg" width="745" height="410" loading="lazy" alt="A Lexx500 robot with green lights gripping a wheeled cart loaded with boxes, in a warehouse with roller shutters"></div><figcaption>Top: AEON NEXT, where I was deployed</figcaption></figure>
+      </article>
+      <article class="proj">
+        <div class="ptxt"><h3>Dasher</h3><p>Package delivery robot for apartment buildings (mansions). Validation of new software and hardware features.</p></div>
+        <figure class="media"><div class="tile empty"><span>Photo not public yet</span></div></figure>
+      </article>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when"><b>Apr – Sep 2025</b><span class="co">HiBot</span><span>Junior Electrical Engineer (Harness) · Contract</span></div>
+    <div class="projs">
+      <article class="proj">
+        <div class="ptxt"><h3>Float Arm</h3><p>Did the wiring of all its electrical boxes in Onshape, and the wiring of its slip rings and their associated PCBs.</p></div>
+        <figure class="media"><div class="tile"><img src="img/hibot-float-arm.jpg" width="387" height="516" loading="lazy" alt="HiBot Float Arm, a long multi-jointed black and orange arm reaching up along an industrial pipe structure"></div></figure>
+      </article>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when"><b>Nov 2024 – Apr 2025</b><span class="co">Yukai Engineering</span><span>Robotics Mechatronics Engineer · Contract</span></div>
+    <div class="projs">
+      <article class="proj">
+        <div class="ptxt"><h3>Social interactive robot</h3><p>Mechanical and electrical design.</p></div>
+        <figure class="media"><div class="tile"><img src="img/yukai-robot.jpg" width="1400" height="933" loading="lazy" alt="Two small rolling robots with large soft wheels, one beige and one slate gray, each with a camera window on the front"></div></figure>
+      </article>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when"><b>Nov 2023 – Oct 2024</b><span class="co">Honda Research Institute Japan</span><span>Robot Hardware Engineer · Contract via Robert Walters</span></div>
+    <div class="projs">
+      <article class="proj">
+        <div class="ptxt"><h3>Haru social robot</h3><p>Redesigned Haru V1, fixed Haru V2’s overheating and electronics issues, and started Haru V3.</p></div>
+        <figure class="media"><div class="tile"><img src="img/haru-v1.jpg" width="705" height="435" loading="lazy" alt="Haru V1: a white dome base with two square screen eyes on a neck, showing round green eyes"></div><div class="tile"><img src="img/haru-v2.jpg" width="870" height="420" loading="lazy" alt="Haru V2: a white dome base with two square screen eyes on a neck, against an olive wall"></div><figcaption>Haru V1 and Haru V2</figcaption></figure>
+      </article>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when"><b>Jun – Nov 2023</b><span class="co">GROOVE X</span><span>Robot Behavior Design Engineer · Internship</span></div>
+    <div class="projs">
+      <article class="proj">
+        <div class="ptxt"><h3>LOVOT companion robot</h3><p>Behavior design, including smile detection and response, listening for being called from another room, and upgrading moving object and robot tracking to Kalman filters.</p></div>
+        <figure class="media"><div class="tile"><img src="img/lovot.jpg" width="380" height="550" loading="lazy" alt="LOVOT companion robot with a cream outfit, blue eyes and raised arms, standing in a hallway"></div></figure>
+      </article>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when"><b>Sep 2022 – Jul 2023</b><span class="co">Telexistence</span><span>Mechatronics Engineer · Internship</span></div>
+    <div class="projs">
+      <article class="proj">
+        <div class="ptxt"><h3>Logistics project</h3><p>Designed a KiCad interface board that reads 18 vacuum sensors and drives 16 solenoid valves, and a laser positioning mechanism in SolidWorks.</p></div>
+        <figure class="media"><div class="tile"><img src="img/telexistence.jpg" width="608" height="465" loading="lazy" alt="A Telexistence robot arm lifting a case of bottled drinks in a warehouse, beside stacked cardboard boxes"></div></figure>
+      </article>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when"><b>Jul – Sep 2022</b><span class="co">Maqamat</span><span>Client: a dance, culture and art company · Main engineer · Contract</span></div>
+    <div class="projs">
+      <article class="proj">
+        <div class="ptxt"><h3>“Walking on Wrinkles” art robot</h3><p>An autonomous robot carrying an 85-inch screen that played the film <em>Walking on Wrinkles</em> at the Lyon Biennale of Contemporary Art. It roamed inside a marked circle, sensed visitors and steered around them while keeping the screen in their view. It ran on its own for the whole event.</p>
+      <div class="figs">
+        <div><b>200 kg</b><span>frame, screen and lithium battery</span></div>
+        <div><b>1.5 months</b><span>from design to installation</span></div>
+        <div><b>4 voltages</b><span>on one power system</span></div>
+      </div>
+      <ul class="points">
+        <li><b>Slow, steady drive under a heavy load</b>High-payload brushless hoverboard hub motors in differential drive. They were built for speed, so I tuned the controller to hold the slow pace the client asked for while staying stable.</li>
+        <li><b>Clean power for every part</b>220 V AC for the screen, 12 V DC motors, 5 V DC controller and 3.3 V DC sensors, with protection and power-conditioning circuits so they did not interfere with each other.</li>
+        <li><b>Sensing people and the boundary</b>Ultrasonic, passive infrared and I2C sensors to detect people and obstacles, and an infrared emitter-receiver array to keep the robot inside the circle.</li>
+        <li><b>Built as an art piece</b>Sensors and parts hidden from view. The project ran between Lebanon and France and was delivered on time, meeting every spec.</li>
+      </ul>
+      <div class="tags"><span>Mobile robot design</span><span>Motor control</span><span>Power electronics</span><span>Sensor integration</span></div></div>
+        <figure class="media"><div class="tile" style="aspect-ratio:848/480;background:#000"><video src="img/biennale-run.mp4" poster="img/biennale-run-poster.jpg" width="848" height="480" autoplay muted loop playsinline preload="metadata" aria-label="The art robot moving slowly inside its boundary circle at the Lyon Biennale"></video></div><div class="tile"><img src="img/biennale-robot.jpg" width="1024" height="768" loading="lazy" alt="The robot, a low black body with a screen on top, inside a white boundary circle on the exhibition floor"></div><figcaption>Moving inside its circle, and parked at the Biennale</figcaption></figure>
+      </article>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when"><b>Feb – Jun 2022</b><span class="co">Spexal</span><span>Internship</span></div>
+    <div class="projs">
+      <article class="proj">
+        <div class="ptxt"><h3>Cutbot gripper</h3><p>Handled the entire mechanical design of the first versions of this gripper.</p></div>
+        <figure class="media"><div class="tile"><img src="img/spexal-cutbot.jpg" width="950" height="1055" loading="lazy" alt="A collaborative robot arm with a black gripper working at a stack of magenta crates behind a safety fence"></div></figure>
+      </article>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#university{background:var(--plane)}
+#university .feature{border-top-color:var(--ink)}
+#university .points li{border-top-color:light-dark(#bdbdb8,#3a3a37)}
+#university .tags span{background:var(--bg)}
+.pics.duo{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.pics.duo figcaption{grid-column:1/-1;margin-top:0}
+@media(min-width:861px){.feature .pics{position:sticky;top:84px}}
+.paper{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;padding:0 18px;border-radius:8px;font-weight:600;text-decoration:none;background:var(--ink);color:var(--bg)}
+.wins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:480px;gap:12px;margin:16px 0}
+.wins div{border-top:4px solid var(--yel);padding-top:6px;font-weight:600;line-height:1.35}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:8px}
+.card{background:var(--bg);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card .plate{border-radius:0;aspect-ratio:16/10;display:grid;place-items:center}
+.card .plate img{height:100%;object-fit:contain}
+.card .plate img.cover{object-fit:cover}
+.card div.txt{padding:16px 18px 20px}
+.card h3{font-size:19px;line-height:1.25}
+.card .course{font-size:14.5px;color:var(--soft);margin:2px 0 8px}
+.card p{margin:0}
+.course-list{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.course-list li{padding:14px 0;border-top:1px solid light-dark(#bdbdb8,#3a3a37)}
+.course-list b{display:block;font-size:17.5px}
+.course-list span{color:var(--soft);font-size:14.5px}
+.course-list p{margin:4px 0 0}
+@media(max-width:700px){.course-list{grid-template-columns:minmax(0,1fr)}.wins{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="university"><div class="wrap">
+  <h2>University projects</h2>
+  <p class="lede">American University of Beirut</p>
+
+  <article class="feature">
+    <div>
+      <h3>SHARE-C medical robot</h3>
+      <div class="meta">Group project · Design, manufacturing and programming</div>
+      <p>A remote-controlled, self-disinfecting robot that delivers items to patients in isolation rooms. The team tested it with patients and staff at AUB Medical Center, and the results are published in <em>ACM Transactions on Human-Robot Interaction</em> (2026).</p>
+      <ul class="points">
+        <li><b>Friendly by design</b>Following human-robot interaction principles, it has a curvy humanoid body with shoulders and a screen for a face, since sculpted human features would have hurt acceptance. The voice was softened to comfort patients.</li>
+        <li><b>Modeled and made by hand</b>Designed in SolidWorks with surface modeling and topography analysis, then built with fiberglass molding, 3D printing and sheet-metal bending.</li>
+        <li><b>Cleans itself</b>An internal disinfectant tank and a spray mechanism cover the robot’s whole surface after each patient visit.</li>
+        <li><b>Programmed in ROS</b>Remote driving, at the nurses’ request, using an open-source motion package. Nurses can change the face and its emotion and play set phrases in Lebanese Arabic.</li>
+      </ul>
+      <a class="paper" href="https://dl.acm.org/doi/10.1145/3748519">Read the paper</a>
+      <div class="tags"><span>SolidWorks</span><span>Fiberglass molding</span><span>3D printing</span><span>Sheet metal</span><span>ROS</span><span>Human-robot interaction</span></div>
+    </div>
+    <figure class="pics duo">
+      <div class="plate"><img src="img/share-c-photo.jpg" width="540" height="777" loading="lazy" alt="A person standing beside the finished teal robot, whose screen face shows cartoon eyes"></div>
+      <div class="plate"><img src="img/share-c-cad.jpg" width="487" height="777" loading="lazy" alt="SolidWorks model of the robot from the front, with a teal body, white arms and a screen head"></div>
+      <figcaption>The finished robot and its SolidWorks model</figcaption>
+    </figure>
+  </article>
+
+  <article class="feature">
+    <div>
+      <h3>Hand of Venus smart prosthetic</h3>
+      <div class="meta">Team lead · Mechanical design, electronics and controls</div>
+      <p>An upper-limb prosthetic hand that chooses its own grip. A myoelectric sensor on the residual limb starts the grasp, a neural network looks at the object and picks the best grip, and the controller carries it out, so the user needs very little input.</p>
+      <ul class="points">
+        <li><b>Mechanical design</b>Designed in SolidWorks and built from 3D-printed plastic and CNC-machined aluminum parts.</li>
+        <li><b>Mechatronics</b>Selected the motors and sensors, soldered them in, and programmed the controller to perform various grasps and estimate forces.</li>
+      </ul>
+      <div class="wins">
+        <div>Highest grade in the mechanical engineering class</div>
+        <div>Winner, AI for Accessibility Hackathon</div>
+      </div>
+      <div class="tags"><span>SolidWorks</span><span>CNC aluminum</span><span>3D printing</span><span>Myoelectric sensing</span><span>Computer vision</span></div>
+    </div>
+    <figure class="pics two">
+      <div class="plate"><img src="img/venus-cad.jpg" width="536" height="410" loading="lazy" alt="SolidWorks model of the prosthetic hand with articulated fingers and a forearm socket"></div>
+      <div class="plate"><img src="img/venus-photo.jpg" width="847" height="398" loading="lazy" alt="The built first prototype: translucent 3D-printed fingers and a blue electronics housing with wiring"></div>
+      <figcaption>First prototype: SolidWorks model and the built hand</figcaption>
+    </figure>
+  </article>
+
+  <h3 style="font-size:21px;margin:8px 0 12px">Course projects</h3>
+  <div class="cards">
+    <article class="card">
+      <div class="plate"><img src="img/exo-sketch.jpg" width="903" height="637" loading="lazy" alt="Hand sketch of a knee exoskeleton with a motor and linkage along the leg, with numbered part labels"></div>
+      <div class="txt"><h3>Knee exoskeleton</h3><div class="course">Biomechatronics</div><p>Designed and sketched a knee exoskeleton to help children with cerebral palsy stand up from sitting and walk, and chose its actuation mechanism, motor, controller, battery and sensors.</p></div>
+    </article>
+    <article class="card">
+      <div class="plate"><img class="cover" src="img/baton.jpg" width="1051" height="582" loading="lazy" alt="Video frame of a conductor with a plotted line tracing the path of the baton tip, titled Trajectory Plotting"></div>
+      <div class="txt"><h3>Conductor baton tracking</h3><div class="course">Computer Vision and Image Processing · Team</div><p>An algorithm that tracks the conductor’s baton and works out the beat pattern the orchestra should follow.</p></div>
+    </article>
+    <article class="card">
+      <div class="plate"><img class="cover" src="img/smart-house.jpg" width="1020" height="485" loading="lazy" alt="Breadboard circuit with an Arduino, sensors, a battery pack and a wheel motor, beside a log of temperature, gas, alarm, light and water readings"></div>
+      <div class="txt"><h3>Smart house controller</h3><div class="course">Instrumentation and Measurements · Highest grade</div><p>Temperature control, burglar alarm, automatic lights and gas-leak detection, plus two extras: water-leak detection and a timed pet feeder.</p></div>
+    </article>
+    <article class="card">
+      <div class="plate"><img src="img/packaging.jpg" width="1058" height="454" loading="lazy" alt="Two SolidWorks views of a three-dimensional packaging mechanism built on a metal frame"></div>
+      <div class="txt"><h3>3D packaging mechanism</h3><div class="course">Machine Design · Design lead</div><p>Made the SolidWorks models; the team built it in the AUB workshop with laser-cut Plexiglass and turned metal rods. Top score as the lightest working model.</p></div>
+    </article>
+  </div>
+
+  <ul class="course-list">
+    <li><b>Eyelid tissue graft</b><span>Bio-Design Capstone · Team, one semester</span><p>A bio-printing method for graftable conjunctiva tissue that mimics mucosal secretion, stretching and immunity, aiming to outperform temporary amniotic membrane grafts. Mentored by AUB Biomedical Engineering and Faculty of Medicine professors.</p></li>
+    <li><b>Upper-limb prosthetics report</b><span>Bio-Design Fundamentals</span><p>A 30-page literature review and the first design stages (empathize, define, ideate), ending in a set of ideas for better prosthetic arms.</p></li>
+    <li><b>Bar pricing model</b><span>Pricing</span><p>A system that raises drink prices as a customer’s blood alcohol level rises, using RFID, real-time optimization and parallel branching, to cut alcohol-related incidents while keeping the bar profitable.</p></li>
+    <li><b>SafeSip</b><span>Engineering Entrepreneurship · Team · Ranked top of the class</span><p>A startup plan for discreet kits, such as toothpicks and acrylic nails, that test drinks for tranquilizers and methanol. Pitched to MENA startup founders and venture capital executives.</p></li>
+  </ul>
+</div></section>
+
+<style>
+#personal .projs{gap:0}
+#personal .proj{padding:26px 0;border-top:1px solid var(--rule)}
+#personal .proj:first-child{border-top:2px solid var(--ink)}
+#personal .proj+.proj{border-top-style:solid}
+#personal .proj{grid-template-columns:minmax(0,1fr) minmax(0,520px)}
+#personal .proj.text{grid-template-columns:minmax(0,1fr)}
+@media(max-width:900px){#personal .proj{grid-template-columns:minmax(0,1fr)}}
+.proj .meta{font-weight:500;color:var(--soft);margin:0 0 10px}
+.media.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.media.three .tile{aspect-ratio:9/16}
+.media.three .tile img.cover,.tile video{object-fit:cover}
+.media.phone{width:min(100%,270px);justify-self:center}
+.media.phone .tile{aspect-ratio:780/1688;background:#000}
+.media.bass .tile:last-of-type img{object-fit:cover}
+video{display:block;background:#000}
+</style>
+<section class="band" id="personal"><div class="wrap">
+  <h2 style="margin-bottom:24px">Personal projects</h2>
+  <div class="projs">
+    <article class="proj">
+      <div class="ptxt"><h3>Coffee grinder</h3><div class="meta">Own design</div><p>A coffee grinder with three interchangeable burrs (flat, conical and ghost) that swap in like a revolver.</p></div>
+      <figure class="media three">
+        <div class="tile"><video src="img/grinder-run.mp4" poster="img/grinder-run-poster.jpg" width="720" height="1280" autoplay muted loop playsinline preload="metadata" aria-label="The grinder running: a motor turns the burr through a universal joint"></video></div>
+        <div class="tile" style="background:#fff"><img src="img/grinder-cad.jpg" width="574" height="634" loading="lazy" alt="SolidWorks model of the grinder: red frame, motor with a universal joint, hopper lid and black burr units below"></div>
+        <div class="tile"><img class="cover" src="img/grinder-grounds.jpg" width="1050" height="1400" loading="lazy" alt="A hand holding a cup of fresh coffee grounds in front of the red grinder"></div>
+        <figcaption>Running, in CAD, and the grounds</figcaption>
+      </figure>
+    </article>
+    <article class="proj">
+      <div class="ptxt"><h3>Meal prep system and app</h3><div class="meta">Own system and app</div><p>A sous vide and air-fryer meal prep system with a modular marinade: one standard base plus a flavor profile that works with any protein. Prepped in three-month sessions.</p><p>I also built an app for it, vibe coded with Claude. It handles inventory, session planning, shopping lists with shopping route optimization, prep checklists and stock tracking.</p></div>
+      <figure class="media phone">
+        <div class="tile"><video src="img/meal-prep-demo.mp4" poster="img/meal-prep-demo-poster.jpg" width="780" height="1688" autoplay muted loop playsinline controls preload="metadata" aria-label="Demo of the meal prep app: planning a session, the shopping list, the shopping route, the prep checklist, bag stock and inventory"></video></div>
+        <figcaption style="text-align:center">App demo</figcaption>
+      </figure>
+    </article>
+    <article class="proj">
+      <div class="ptxt"><h3>Bass restoration</h3><div class="meta">Repair and paint</div><p>Repaired and painted a Yamaha Motion MB-3 bass from 1986.</p></div>
+      <figure class="media two bass">
+        <div class="tile"><img src="img/bass-paint.jpg" width="1400" height="788" loading="lazy" alt="The bass body freshly sprayed red, drying on cardboard"></div>
+        <div class="tile"><img src="img/bass-uv.jpg" width="787" height="1400" loading="lazy" alt="The finished bass glowing red under ultraviolet light, with a patterned strap"></div>
+      </figure>
+    </article>
+    <article class="proj text">
+      <div class="ptxt"><h3>Home automation with SwitchBot</h3><div class="meta">Own setup</div><p>Automated curtains, fans, lights, locks, and coffee and cooking pots. Includes a low-profile board I designed as an entry test for HiBot (everything fits within 4 mm), which I ended up using here.</p></div>
+    </article>
+    <article class="proj text">
+      <div class="ptxt"><h3>Wiser Beirut</h3><div class="meta">Co-founder · Exited by acquisition</div><p>Software that relayed statistics and sales data between event sponsors and the promoters they hired.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+footer{background:#111;color:#fff}
+footer h2{color:#fff}
+.contact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:18px}
+.contact div{border-top:2px solid var(--yel);padding-top:10px}
+.contact small{display:block;color:#b8b8b2;font-size:14px}
+.contact span,.contact a{font-size:18px;font-weight:600;color:#fff;overflow-wrap:anywhere}
+#copy{margin-top:8px;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid #fff;background:transparent;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+footer .end{margin-top:36px;color:#b8b8b2;font-size:14px}
+@media(max-width:960px){.contact{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <div class="contact">
+    <div><small>Email</small><span id="mail">nijaddubayssi@gmail.com</span><br><button id="copy" type="button">Copy email</button></div>
+    <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/nijad-aldubayssi/">linkedin.com/in/nijad-aldubayssi</a></div>
+    <div><small>Full CV</small><a href="cv.html">Experience, skills and education</a></div>
+    <div><small>Portfolio PDF</small><a href="https://drive.google.com/file/d/1T4gJvsQgRAGU5B0RSNJnm6IsFJotXGxi/view?usp=sharing">Download PDF</a></div>
+  </div>
+  <div class="end">Nijad AlDubayssi · Tokyo, Japan</div>
+</div></footer>
+
+<script>
+{
+  const b = document.getElementById('copy');
+  b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(document.getElementById('mail').textContent); b.textContent = 'Copied'; }
+    catch (e) { b.textContent = 'Select the email above to copy'; }
+  });
+}
+</script>
+</body>
+</html>
